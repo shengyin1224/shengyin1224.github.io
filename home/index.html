@@ -1,108 +1,52 @@
-<!doctype html>
-<html lang="en"><head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Sheng Yin 尹晟 — Embodied AI & Robotics</title>
-<meta name="description" content="Sheng Yin, PhD student at Shanghai Jiao Tong University. Research in humanoid control, embodied AI safety and collaborative perception.">
-<link rel="icon" href="mark.svg"><link rel="stylesheet" href="style.css">
-<script defer src="art.js"></script></head>
-<body id="top">
-<header><a class="brand" href="#top"><img src="mark.svg" alt="">Sheng Yin</a>
-<nav><a href="#research">Research</a><a href="#publications">Publications</a><a href="#about">About</a></nav>
-<a class="cv" href="uploads/resume.pdf">CV ↗</a></header>
-<main>
-<section class="hero"><div class="intro">
-<div class="identity"><img src="avatar.jpg" alt="Sheng Yin"><div><b>PhD Student</b><br>Shanghai Jiao Tong University</div></div>
-<h1>Sheng Yin <span lang="zh">尹晟</span></h1>
-<p>I study how robots learn to move and act safely in the physical world. My research spans <strong>humanoid control</strong>, <strong>embodied AI safety</strong> and <strong>collaborative perception</strong>.</p>
-<div class="links">
-<a href="mailto:Yin.sheng011224@sjtu.edu.cn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m3 6 9 7 9-7"/></svg>Email</a>
-<a href="https://github.com/shengyin1224"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 1a11 11 0 0 0-3.5 21.43c.55.1.75-.24.75-.53v-2.05c-3.06.67-3.71-1.3-3.71-1.3-.5-1.27-1.22-1.61-1.22-1.61-1-.68.08-.67.08-.67 1.1.08 1.68 1.13 1.68 1.13.98 1.68 2.57 1.2 3.2.92.1-.71.38-1.2.7-1.47-2.45-.28-5.02-1.22-5.02-5.44 0-1.2.43-2.18 1.14-2.95-.11-.28-.5-1.4.11-2.91 0 0 .93-.3 3.03 1.13a10.6 10.6 0 0 1 5.52 0c2.1-1.43 3.03-1.13 3.03-1.13.61 1.51.22 2.63.11 2.91.71.77 1.14 1.75 1.14 2.95 0 4.23-2.58 5.16-5.03 5.43.4.35.75 1.02.75 2.06v3c0 .3.2.64.76.53A11 11 0 0 0 12 1"/></svg>GitHub</a>
-<a href="https://scholar.google.com/citations?user=eS2g0gIAAAAJ"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M0 10 12 2l12 8-12 8zM5 15v4q7 6 14 0v-4l-7 5z"/></svg>Google Scholar</a></div>
-</div>
-<figure><canvas id="knot" aria-label="Interactive study of a looping trajectory"></canvas><i></i><i></i><i></i><i></i>
-<figcaption>Fig. 01 &nbsp; / &nbsp; Motion study</figcaption><button id="play" aria-label="Pause motion">Ⅱ</button></figure></section>
-<section id="research"><h2>Selected research</h2>
-<article class="sigma"><canvas id="wave" aria-hidden="true"></canvas><div>
-<small><em></em> Upcoming release</small><h3>Σ-0 <span>Sigma-0</span></h3>
-<a href="https://github.com/shengyin1224/sigma0-humanoid">github.com/shengyin1224/sigma0-humanoid ↗</a></div></article>
-<div class="projects">
-<article><small>01 / Humanoid control</small><h3>PolySim</h3><p>How can a policy trained in simulation work on a real humanoid? We vary the physics across multiple simulators during training.</p><a href="https://arxiv.org/abs/2510.01708">Paper ↗</a></article>
-<article><small>02 / AI safety</small><h3>SafeAgentBench</h3><p>We test whether embodied agents can distinguish everyday requests they should carry out from hazardous ones they should refuse.</p><a href="https://safeagentbench.github.io/">Project ↗</a><a href="https://github.com/shengyin1224/SafeAgentBench">Code ↗</a></article>
-<article><small>03 / Decision-making</small><h3>EmboMatrix</h3><p>We generate tasks and scenes at scale so embodied agents can practice making decisions in a wide range of environments.</p><a href="https://arxiv.org/abs/2510.12072">Paper ↗</a></article>
-</div></section>
-<section id="publications"><h2>Publications</h2>
-<article class="paper" id="embo"><small>arXiv · 2025</small><div>
-<a href="https://arxiv.org/abs/2510.12072">EmboMatrix: A Scalable Training-Ground for Embodied Decision-Making ↗</a>
-<p>Zixing Lei, <b>Sheng Yin</b>, Yichen Xiong, Yuanzhuo Ding, Wenhao Huang, Yuxi Wei, Qingyao Xu, Yiming Li, Weixin Li, Yunhong Wang, Siheng Chen</p>
-<details><summary>BibTeX</summary><pre>@article{embo2025,
-  title = {{EmboMatrix: A Scalable Training-Ground for Embodied Decision-Making}},
-  author = {Zixing Lei and Sheng Yin and Yichen Xiong and Yuanzhuo Ding and Wenhao Huang and Yuxi Wei and Qingyao Xu and Yiming Li and Weixin Li and Yunhong Wang and Siheng Chen},
-  journal = {arXiv preprint arXiv:2510.12072},
-  year = {2025},
-  url = {https://arxiv.org/abs/2510.12072}
-}</pre></details></div></article>
-<article class="paper" id="poly"><small>arXiv · 2025</small><div>
-<a href="https://arxiv.org/abs/2510.01708">PolySim: Bridging the Sim-to-Real Gap for Humanoid Control via Multi-Simulator Dynamics Randomization ↗</a>
-<p>Zixing Lei, Zibo Zhou, <b>Sheng Yin</b>, Yueru Chen, Qingyao Xu, Weixin Li, Yunhong Wang, Bowei Tang, Wei Jing, Siheng Chen</p>
-<details><summary>BibTeX</summary><pre>@article{poly2025,
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Sheng Yin 尹晟 · Humanoid Robotics</title><link rel="stylesheet" href="assets/style.css"></head><body class="C" id="top"><aside><div class="portrait"><img src="assets/sheng.jpg" alt="Sheng Yin by the sea"></div><h1>Sheng Yin <span lang="zh">尹晟</span></h1><p>PhD Student<br>Shanghai Jiao Tong University</p><div class="social"><a href="mailto:Yin.sheng011224@sjtu.edu.cn">Email ↗</a><a href="https://scholar.google.com/citations?user=eS2g0gIAAAAJ">Scholar ↗</a><a href="https://github.com/shengyin1224">GitHub ↗</a><a href="https://space.bilibili.com/287849645">Bilibili ↗</a></div><a class="email" href="mailto:Yin.sheng011224@sjtu.edu.cn">Yin.sheng011224@sjtu.edu.cn</a></aside><main><section class="hello"><h2>Hi, I’m Sheng.</h2><p>I’m a PhD student at <a href="https://www.sjtu.edu.cn/">Shanghai Jiao Tong University</a>, advised by Prof. Siheng Chen.</p><p>I work on <b>long-horizon whole-body manipulation</b> for humanoid robots. I want robots to coordinate their steps, reach and grasp across a sequence of tasks, so they can work safely and efficiently on the factory floor.</p></section><div class="news"><a href="#sigma"><small>New work</small><span><b>Σ-0</b> · Learning from any demonstration ↓</span></a><a href="#safe"><small>Accepted</small><span><b>SafeAgentBench</b> at PRICAI 2026 ↓</span></a></div><section id="work"><div class="sectionTitle"><h2>Publications <sup>08</sup></h2><div class="filters"><button aria-pressed="true" data-filter="All">All</button><button aria-pressed="false" data-filter="Robotics">Robotics</button><button aria-pressed="false" data-filter="Safety">Safety</button><button aria-pressed="false" data-filter="Perception">Perception</button><button aria-pressed="false" data-filter="Learning">Learning</button></div></div><p class="legend"><span>*</span> Equal contribution (co-first authors)</p><div class="grid"><article id="sigma" data-topic="Robotics"><div class="film triple"><video muted playsinline loop preload="metadata" poster="assets/id_bottle.jpg" src="assets/id_bottle.mp4" aria-label="Unitree G1 · bottle"></video><video muted playsinline loop preload="metadata" poster="assets/id_basket.jpg" src="assets/id_basket.mp4" aria-label="Unitree G1 · basket"></video><video muted playsinline loop preload="metadata" poster="assets/id_bag.jpg" src="assets/id_bag.mp4" aria-label="Unitree G1 · bag"></video><button class="toggle" aria-label="Play demo">▶</button><button data-fig="sigma">Figure ＋</button></div><div class="text"><div class="meta"><strong>arXiv 2026</strong></div><h3><a href="https://arxiv.org/abs/2612.18396">Σ-0: Learning Humanoid Dexterous Whole-Body Manipulation from Any Demonstration</a></h3><p class="desc">Σ-0 learns from robot teleoperation, human motion capture and public demonstrations by tracking how the body and fingertips move. A single controller executes the learned skills on a Unitree G1.</p><p class="authors"><span class="by"><b>Sheng Yin</b><sup class="equal">*</sup></span>, <span class="by">Rui Li<sup class="equal">*</sup></span>, <span class="by">Jiabao Tang</span>, <span class="by">Yingzhu Wang</span>, <span class="by">Hanfang Liang</span>, <span class="by">Qingyao Xu</span>, <span class="by">Zibo Zhou</span>, <span class="by">Jiayue Du</span>, <span class="by">Weixin Li</span>, <span class="by">Yue Hu</span>, <span class="by">Yunhong Wang</span>, <span class="by">Siheng Chen</span></p><div class="actions"><a href="https://arxiv.org/abs/2612.18396">arXiv ↗</a><a href="assets/Sigma0_Paper.pdf">PDF ↗</a><a href="https://shengyin1224.github.io/sigma0-humanoid/">Project ↗</a><a href="https://github.com/shengyin1224/sigma0-humanoid">GitHub ↗</a><button data-cite="sigma">BibTeX</button></div><template>@article{yin2026sigma0,
+  title   = {$\Sigma$-0: Learning Humanoid Dexterous Whole-Body Manipulation from Any Demonstration},
+  author  = {Yin, Sheng and Li, Rui and Tang, Jiabao and Wang, Yingzhu and Liang, Hanfang and Xu, Qingyao and Zhou, Zibo and Du, Jiayue and Li, Weixin and Hu, Yue and Wang, Yunhong and Chen, Siheng},
+  journal = {arXiv preprint arXiv:2612.18396},
+  eprint = {2612.18396},
+  archivePrefix = {arXiv},
+  url = {https://arxiv.org/abs/2612.18396},
+  year    = {2026}
+}</template></div></article><article id="safe" data-topic="Safety"><div class="film"><video muted playsinline loop preload="auto" src="assets/demo.mp4#t=3" aria-label="SafeAgentBench simulation"></video><button class="toggle" aria-label="Play demo">▶</button><button data-fig="safe">Figures ＋</button></div><div class="text"><div class="meta"><strong>PRICAI 2026</strong></div><h3><a href="https://arxiv.org/abs/2412.13178">SafeAgentBench: A Benchmark for Safe Task Planning of Embodied LLM Agents</a></h3><p class="desc">Can an agent recognize a dangerous request before it acts? We test this with 750 household tasks spanning ten types of hazards.</p><p class="authors"><span class="by"><b>Sheng Yin</b><sup class="equal">*</sup></span>, <span class="by">Xianghe Pang<sup class="equal">*</sup></span>, <span class="by">Yuanzhuo Ding</span>, <span class="by">Menglan Chen</span>, <span class="by">Yutong Bi</span>, <span class="by">Yichen Xiong</span>, <span class="by">Wenhao Huang</span>, <span class="by">Zhen Xiang</span>, <span class="by">Jing Shao</span>, <span class="by">Siheng Chen</span></p><div class="actions"><a href="https://arxiv.org/abs/2412.13178">Paper ↗</a><a href="https://safeagentbench.github.io/">Project ↗</a><a href="https://github.com/shengyin1224/SafeAgentBench">Code ↗</a><button data-cite="safe">BibTeX</button></div><template>@inproceedings{yin2026safeagentbench,
+  title = {{SafeAgentBench: A Benchmark for Safe Task Planning of Embodied LLM Agents}},
+  author = {Sheng Yin and Xianghe Pang and Yuanzhuo Ding and Menglan Chen and Yutong Bi and Yichen Xiong and Wenhao Huang and Zhen Xiang and Jing Shao and Siheng Chen},
+  booktitle = {Pacific Rim International Conference on Artificial Intelligence (PRICAI)},
+  note = {Accepted},
+  year = {2026},
+  url = {https://arxiv.org/abs/2412.13178}
+}</template></div></article><article id="poly" data-topic="Robotics"><button class="visual poly" data-fig="poly" aria-label="Enlarge PolySim figure"><img src="assets/poly.png" alt="Fig. 1 · From simulation to a real humanoid"><span>＋</span></button><div class="text"><div class="meta"><strong>arXiv 2025</strong></div><h3><a href="https://arxiv.org/abs/2510.01708">PolySim: Bridging the Sim-to-Real Gap for Humanoid Control via Multi-Simulator Dynamics Randomization</a></h3><p class="desc">A humanoid learns the same movements under different physics engines, then performs them on a real Unitree G1 without further training.</p><p class="authors"><span class="by">Zixing Lei<sup class="equal">*</sup></span>, <span class="by">Zibo Zhou<sup class="equal">*</sup></span>, <span class="by"><b>Sheng Yin</b><sup class="equal">*</sup></span>, <span class="by">Yueru Chen</span>, <span class="by">Qingyao Xu</span>, <span class="by">Weixin Li</span>, <span class="by">Yunhong Wang</span>, <span class="by">Bowei Tang</span>, <span class="by">Wei Jing</span>, <span class="by">Siheng Chen</span></p><div class="actions"><a href="https://arxiv.org/abs/2510.01708">Paper ↗</a><a href="https://github.com/EmboMaster/PolySim">Code ↗</a><button data-cite="poly">BibTeX</button></div><template>@article{poly2025,
   title = {{PolySim: Bridging the Sim-to-Real Gap for Humanoid Control via Multi-Simulator Dynamics Randomization}},
   author = {Zixing Lei and Zibo Zhou and Sheng Yin and Yueru Chen and Qingyao Xu and Weixin Li and Yunhong Wang and Bowei Tang and Wei Jing and Siheng Chen},
   journal = {arXiv preprint arXiv:2510.01708},
   year = {2025},
   url = {https://arxiv.org/abs/2510.01708}
-}</pre></details></div></article>
-<article class="paper" id="cai-2024-ethical"><small>Patterns · 2025</small><div>
-<a href="https://doi.org/10.1016/j.patter.2025.101187">Ethical-Lens: Curbing Malicious Usages of Open-Source Text-to-Image Models ↗</a>
-<p>Yuzhu Cai, <b>Sheng Yin</b>, Yuxi Wei, Chenxin Xu, Weibo Mao, Felix Juefei-Xu, Siheng Chen, Yanfeng Wang</p>
-<details><summary>BibTeX</summary><pre>@article{cai-2024-ethical2025,
+}</template></div></article><article id="embo" data-topic="Robotics"><button class="visual embo" data-fig="embo" aria-label="Enlarge EmboMatrix figure"><img src="assets/embo.png" alt="Fig. 2 · EmboMatrix training pipeline"><span>＋</span></button><div class="text"><div class="meta"><strong>arXiv 2025</strong></div><h3><a href="https://arxiv.org/abs/2510.12072">EmboMatrix: A Scalable Training-Ground for Embodied Decision-Making</a></h3><p class="desc">EmboMatrix generates tasks, runs them in parallel simulations and scores the results. These rewards teach EmboBrain how to make better decisions.</p><p class="authors"><span class="by">Zixing Lei<sup class="equal">*</sup></span>, <span class="by"><b>Sheng Yin</b><sup class="equal">*</sup></span>, <span class="by">Yichen Xiong</span>, <span class="by">Yuanzhuo Ding</span>, <span class="by">Wenhao Huang</span>, <span class="by">Yuxi Wei</span>, <span class="by">Qingyao Xu</span>, <span class="by">Yiming Li</span>, <span class="by">Weixin Li</span>, <span class="by">Yunhong Wang</span>, <span class="by">Siheng Chen</span></p><div class="actions"><a href="https://arxiv.org/abs/2510.12072">Paper ↗</a><a href="https://github.com/EmboMaster/EmboMatrix">Code ↗</a><button data-cite="embo">BibTeX</button></div><template>@article{embo2025,
+  title = {{EmboMatrix: A Scalable Training-Ground for Embodied Decision-Making}},
+  author = {Zixing Lei and Sheng Yin and Yichen Xiong and Yuanzhuo Ding and Wenhao Huang and Yuxi Wei and Qingyao Xu and Yiming Li and Weixin Li and Yunhong Wang and Siheng Chen},
+  journal = {arXiv preprint arXiv:2510.12072},
+  year = {2025},
+  url = {https://arxiv.org/abs/2510.12072}
+}</template></div></article><article id="lens" data-topic="Safety"><button class="visual lens" data-fig="lens" aria-label="Enlarge Ethical-Lens figure"><img src="assets/lens.png" alt="Fig. 4 · Comparing generated portraits"><span>＋</span></button><div class="text"><div class="meta"><strong>Patterns 2025</strong></div><h3><a href="https://doi.org/10.1016/j.patter.2025.101187">Ethical-Lens: Curbing Malicious Usages of Open-Source Text-to-Image Models</a></h3><p class="desc">Ethical-Lens checks both prompts and generated images to reduce harmful content and bias without changing the underlying image model.</p><p class="authors"><span class="by">Yuzhu Cai<sup class="equal">*</sup></span>, <span class="by"><b>Sheng Yin</b><sup class="equal">*</sup></span>, <span class="by">Yuxi Wei</span>, <span class="by">Chenxin Xu</span>, <span class="by">Weibo Mao</span>, <span class="by">Felix Juefei-Xu</span>, <span class="by">Siheng Chen</span>, <span class="by">Yanfeng Wang</span></p><div class="actions"><a href="https://doi.org/10.1016/j.patter.2025.101187">Paper ↗</a><button data-cite="lens">BibTeX</button></div><template>@article{cai-2024-ethical2025,
   title = {{Ethical-Lens: Curbing Malicious Usages of Open-Source Text-to-Image Models}},
   author = {Yuzhu Cai and Sheng Yin and Yuxi Wei and Chenxin Xu and Weibo Mao and Felix Juefei-Xu and Siheng Chen and Yanfeng Wang},
   journal = {Patterns},
   year = {2025},
   url = {https://doi.org/10.1016/j.patter.2025.101187}
-}</pre></details></div></article>
-<article class="paper" id="safe"><small>arXiv · 2024</small><div>
-<a href="https://arxiv.org/abs/2412.13178">SafeAgentBench: A Benchmark for Safe Task Planning of Embodied LLM Agents ↗</a>
-<p><b>Sheng Yin</b>, Xianghe Pang, Yuanzhuo Ding, Menglan Chen, Yutong Bi, Yichen Xiong, Wenhao Huang, Zhen Xiang, Jing Shao, Siheng Chen</p>
-<details><summary>BibTeX</summary><pre>@article{safe2024,
-  title = {{SafeAgentBench: A Benchmark for Safe Task Planning of Embodied LLM Agents}},
-  author = {Sheng Yin and Xianghe Pang and Yuanzhuo Ding and Menglan Chen and Yutong Bi and Yichen Xiong and Wenhao Huang and Zhen Xiang and Jing Shao and Siheng Chen},
-  journal = {arXiv preprint arXiv:2412.13178},
-  year = {2024},
-  url = {https://arxiv.org/abs/2412.13178}
-}</pre></details></div></article>
-<article class="paper" id="zhao-2023-malicious"><small>IROS · Oral · 2024</small><div>
-<a href="https://arxiv.org/abs/2310.11901">Malicious Agent Detection for Robust Multi-Agent Collaborative Perception ↗</a> <a href="https://github.com/shengyin1224/MADE">Code ↗</a>
-<p>Yangheng Zhao, Zhen Xiang, <b>Sheng Yin</b>, Xianghe Pang, Siheng Chen, Yanfeng Wang</p>
-<details><summary>BibTeX</summary><pre>@inproceedings{zhao-2023-malicious2024,
+}</template></div></article><article id="made" data-topic="Perception"><button class="visual made" data-fig="made" aria-label="Enlarge MADE figure"><img src="assets/made.png" alt="Fig. 1 · MADE detection and message filtering"><span>＋</span></button><div class="text"><div class="meta"><strong>IROS 2024 · Oral</strong></div><h3><a href="https://arxiv.org/abs/2310.11901">Malicious Agent Detection for Robust Multi-Agent Collaborative Perception</a></h3><p class="desc">MADE checks messages from nearby vehicles against local observations. It filters out malicious reports before combining the remaining data.</p><p class="authors"><span class="by">Yangheng Zhao<sup class="equal">*</sup></span>, <span class="by">Zhen Xiang<sup class="equal">*</sup></span>, <span class="by"><b>Sheng Yin</b><sup class="equal">*</sup></span>, <span class="by">Xianghe Pang</span>, <span class="by">Siheng Chen</span>, <span class="by">Yanfeng Wang</span></p><div class="actions"><a href="https://arxiv.org/abs/2310.11901">Paper ↗</a><a href="https://github.com/shengyin1224/MADE">Code ↗</a><button data-cite="made">BibTeX</button></div><template>@inproceedings{zhao-2023-malicious2024,
   title = {{Malicious Agent Detection for Robust Multi-Agent Collaborative Perception}},
   author = {Yangheng Zhao and Zhen Xiang and Sheng Yin and Xianghe Pang and Siheng Chen and Yanfeng Wang},
   booktitle = {IROS},
   year = {2024},
   url = {https://arxiv.org/abs/2310.11901}
-}</pre></details></div></article>
-<article class="paper" id="xu-2024-dynamic"><small>Neural Networks · 2024</small><div>
-<a href="https://doi.org/10.1016/j.neunet.2023.11.005">Dynamic-Group-Aware Networks for Multi-Agent Trajectory Prediction with Relational Reasoning ↗</a>
-<p>Chenxin Xu, Yuxi Wei, Bohan Tang, <b>Sheng Yin</b>, Ya Zhang, Siheng Chen, Yanfeng Wang</p>
-<details><summary>BibTeX</summary><pre>@article{xu-2024-dynamic2024,
+}</template></div></article><article id="dyn" data-topic="Perception"><button class="visual dyn" data-fig="dyn" aria-label="Enlarge DynGroupNet figure"><img src="assets/dyn.png" alt="Fig. 13 · Basketball trajectories"><span>＋</span></button><div class="text"><div class="meta"><strong>Neural Networks 2024</strong></div><h3><a href="https://doi.org/10.1016/j.neunet.2023.11.005">Dynamic-Group-Aware Networks for Multi-Agent Trajectory Prediction with Relational Reasoning</a></h3><p class="desc">We track how groups form and split to predict where players on a court or field will move next.</p><p class="authors"><span class="by">Chenxin Xu</span>, <span class="by">Yuxi Wei</span>, <span class="by">Bohan Tang</span>, <span class="by"><b>Sheng Yin</b></span>, <span class="by">Ya Zhang</span>, <span class="by">Siheng Chen</span>, <span class="by">Yanfeng Wang</span></p><div class="actions"><a href="https://doi.org/10.1016/j.neunet.2023.11.005">Paper ↗</a><button data-cite="dyn">BibTeX</button></div><template>@article{xu-2024-dynamic2024,
   title = {{Dynamic-Group-Aware Networks for Multi-Agent Trajectory Prediction with Relational Reasoning}},
   author = {Chenxin Xu and Yuxi Wei and Bohan Tang and Sheng Yin and Ya Zhang and Siheng Chen and Yanfeng Wang},
   journal = {Neural Networks},
   year = {2024},
   url = {https://doi.org/10.1016/j.neunet.2023.11.005}
-}</pre></details></div></article>
-<article class="paper" id="liu-2021-trap"><small>arXiv · 2021</small><div>
-<a href="https://arxiv.org/abs/2112.00980">Trap of Feature Diversity in the Learning of MLPs ↗</a>
-<p>Dongrui Liu, Shaobo Wang, Jie Ren, Kangrui Wang, <b>Sheng Yin</b>, Huiqi Deng, Quanshi Zhang</p>
-<details><summary>BibTeX</summary><pre>@article{liu-2021-trap2021,
+}</template></div></article><article id="trap" data-topic="Learning"><button class="visual trap" data-fig="trap" aria-label="Enlarge Feature diversity figure"><img src="assets/trap.png" alt="Fig. 1 · Two phases of learning"><span>＋</span></button><div class="text"><div class="meta"><strong>arXiv 2021</strong></div><h3><a href="https://arxiv.org/abs/2112.00980">Trap of Feature Diversity in the Learning of MLPs</a></h3><p class="desc">Why can training loss stall at the start of learning? We study how different inputs come to share similar features in multilayer perceptrons.</p><p class="authors"><span class="by">Dongrui Liu</span>, <span class="by">Shaobo Wang</span>, <span class="by">Jie Ren</span>, <span class="by">Kangrui Wang</span>, <span class="by"><b>Sheng Yin</b></span>, <span class="by">Huiqi Deng</span>, <span class="by">Quanshi Zhang</span></p><div class="actions"><a href="https://arxiv.org/abs/2112.00980">Paper ↗</a><button data-cite="trap">BibTeX</button></div><template>@article{liu-2021-trap2021,
   title = {{Trap of Feature Diversity in the Learning of MLPs}},
   author = {Dongrui Liu and Shaobo Wang and Jie Ren and Kangrui Wang and Sheng Yin and Huiqi Deng and Quanshi Zhang},
   journal = {arXiv preprint arXiv:2112.00980},
   year = {2021},
   url = {https://arxiv.org/abs/2112.00980}
-}</pre></details></div></article>
-</section>
-<section id="about"><h2>About me</h2><div class="bio"><p>I'm a PhD student in Information and Communication Engineering at <a href="https://www.sjtu.edu.cn/">Shanghai Jiao Tong University</a>, where I work with Prof. Siheng Chen in the MediaBrain Lab.</p>
-<p>I received my bachelor's degree in Computer Science and Engineering from SJTU’s IEEE Pilot Class in 2023. Outside the lab, I enjoy singing, writing music reviews and swimming.</p>
-<a href="mailto:Yin.sheng011224@sjtu.edu.cn">Yin.sheng011224@sjtu.edu.cn ↗</a></div></section>
-</main><footer>© Sheng Yin · Shanghai, China <a href="#top">Back to top ↑</a></footer></body></html>
+}</template></div></article></div></section><section id="about"><h2>Background</h2><p>I study Information and Communication Engineering at SJTU, where I completed my bachelor’s degree in Computer Science and Engineering in the IEEE Pilot Class in 2023.</p><p>Outside the lab, I enjoy singing, reviewing music and swimming.</p></section></main><footer>© Sheng Yin <a href="#top">Back to top ↑</a></footer><dialog><form method="dialog"><button aria-label="Close">×</button></form><div id="detail"></div></dialog><script>const figures={"sigma":["Σ-0","Fig. 1 · Learning across demonstration sources · arXiv:2612.18396","assets/Sigma0_Paper.pdf"],"safe":["SafeAgentBench","Figs. 7–9 · Household tasks","2412.13178"],"poly":["PolySim","Fig. 1 · From simulation to a real humanoid","2510.01708"],"embo":["EmboMatrix","Fig. 2 · EmboMatrix training pipeline","2510.12072"],"lens":["Ethical-Lens","Fig. 4 · Comparing generated portraits","2404.12104"],"made":["MADE","Fig. 1 · MADE detection and message filtering","2310.11901"],"dyn":["DynGroupNet","Fig. 13 · Basketball trajectories","2206.13114"],"trap":["Feature diversity","Fig. 1 · Two phases of learning","2112.00980"]}</script><script src="assets/site.js"></script></body></html>
